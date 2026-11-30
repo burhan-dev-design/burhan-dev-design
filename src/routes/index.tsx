@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import portrait from "@/assets/burhanuddin_portrait.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -61,11 +62,11 @@ function Index() {
               <a href="#football" className="rounded-md bg-barca-red px-6 py-3 font-semibold text-accent-foreground transition hover:opacity-90">Football story</a>
             </div>
           </div>
-          <div className="mx-auto flex aspect-square w-64 items-center justify-center rounded-full border-8 border-gold/80 bg-primary/40 md:w-80">
-            <div className="text-center">
-              <div className="font-display text-8xl font-bold">B</div>
-              <div className="mt-1 text-sm font-semibold uppercase tracking-[0.3em] text-gold">Més que un club</div>
+          <div className="mx-auto flex flex-col items-center">
+            <div className="aspect-square w-64 overflow-hidden rounded-full border-8 border-gold/80 shadow-card md:w-80">
+              <img src={portrait.url} alt="Portrait of Burhanuddin" width={320} height={320} fetchPriority="high" className="h-full w-full object-cover object-[50%_45%]" />
             </div>
+            <div className="mt-4 text-sm font-semibold uppercase tracking-[0.3em] text-gold">Més que un club</div>
           </div>
         </div>
       </section>
