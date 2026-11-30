@@ -30,7 +30,7 @@ const journey = [
 
 const matches = [
   { result: "WON", score: "1 – 0", title: "First ever school match", text: "Represented the school for the first time and defended solidly to keep a clean sheet.", win: true },
-  { result: "LOST", score: "0 – 3", title: "Second match", text: "A tough game and a lesson learned — fuel for the solo training sessions that followed.", win: false },
+  { result: "LOST", score: "0 – 3", title: "Second match", text: "A tough defeat that hurt — but he overcame it and came back stronger through solo training.", win: false },
 ];
 
 function Index() {
@@ -132,7 +132,13 @@ function Index() {
       <section id="football" className="bg-hero py-20 text-primary-foreground">
         <div className="mx-auto max-w-6xl px-5">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold">Football</p>
-          <h2 className="mt-2 mb-10 font-display text-4xl font-bold uppercase md:text-5xl">Defender for my school</h2>
+          <h2 className="mt-2 mb-5 font-display text-4xl font-bold uppercase md:text-5xl">Defender for my school</h2>
+          <div className="mb-10 flex flex-wrap items-center gap-3">
+            <span className="text-sm text-primary-foreground/80">Positions:</span>
+            {[["RB", "Right Back"], ["RWB", "Right Wing Back"], ["RW", "Right Winger"]].map(([a, n]) => (
+              <span key={a} className="rounded-full border border-gold/60 px-4 py-1 text-sm font-semibold"><span className="text-gold">{a}</span> · {n}</span>
+            ))}
+          </div>
           <div className="grid gap-6 md:grid-cols-2">
             {matches.map((m) => (
               <div key={m.title} className="rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-7 backdrop-blur">
@@ -144,6 +150,19 @@ function Index() {
                 <p className="mt-2 text-primary-foreground/80">{m.text}</p>
               </div>
             ))}
+          </div>
+          <div className="mt-10 rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-7">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold">21 Oct – 21 Nov 2026 &amp; counting</p>
+            <h3 className="mt-2 font-display text-2xl font-bold">The comeback run</h3>
+            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, he bounced back in style: 2 school matches and 3 with friends.</p>
+            <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
+              {[["5", "Matches"], ["16", "Goals"], ["8", "Assists"], ["24", "Goals + Assists"]].map(([v, l]) => (
+                <div key={l} className="rounded-lg bg-primary/40 p-4 text-center">
+                  <div className="font-display text-4xl font-bold text-gold">{v}</div>
+                  <div className="mt-1 text-sm text-primary-foreground/80">{l}</div>
+                </div>
+              ))}
+            </div>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {[["Solo training", "Trains alone to sharpen fitness, defending and ball control."], ["Football brain", "Deep knowledge of tactics, players, history and the game."], ["Visca Barça", "Huge Lionel Messi fan and a lifelong FC Barcelona supporter."]].map(([t, d]) => (
