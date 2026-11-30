@@ -154,7 +154,7 @@ function Index() {
           <div className="mt-10 rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-7">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold">21 Oct – 21 Nov 2026 &amp; counting</p>
             <h3 className="mt-2 font-display text-2xl font-bold">The comeback run</h3>
-            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, he bounced back in style: 2 school matches and 3 with friends.</p>
+            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, he bounced back in style: 2 school P.T matches and 3 with friends(bigger than him btw).</p>
             <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
               {[["5", "Matches"], ["16", "Goals"], ["8", "Assists"], ["24", "Goals + Assists"]].map(([v, l]) => (
                 <div key={l} className="rounded-lg bg-primary/40 p-4 text-center">
