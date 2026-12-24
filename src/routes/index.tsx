@@ -24,13 +24,13 @@ const stats = [
 
 const journey = [
   { tag: "PT-1", title: "Scored 80%", text: "A strong start to 9th grade in the first Periodic Test." },
-  { tag: "2–3 months", title: "Self-study", text: "I studied on my own with discipline and focus — no shortcuts." },
-  { tag: "Term-1", title: "88% & Class Topper", text: "An 8-point jump that put me at the top of the class." },
+  { tag: "2–3 months", title: "Self-study", text: "Studied on his own with discipline and focus — no shortcuts." },
+  { tag: "Term-1", title: "88% & Class Topper", text: "An 8-point jump that put him at the top of the class." },
 ];
 
 const matches = [
-  { result: "WON", score: "1 – 0", title: "First ever school match", text: "I represented my school for the first time and defended solidly to keep a clean sheet.", win: true },
-  { result: "LOST", score: "0 – 3", title: "Second match", text: "A tough defeat that hurt — but I overcame it and came back stronger through solo training.", win: false },
+  { result: "WON", score: "1 – 0", title: "First ever school match", text: "Represented the school for the first time and defended solidly to keep a clean sheet.", win: true },
+  { result: "LOST", score: "0 – 3", title: "Second match", text: "A tough defeat that hurt — but he overcame it and came back stronger through solo training.", win: false },
 ];
 
 function Index() {
@@ -154,7 +154,7 @@ function Index() {
           <div className="mt-10 rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-7">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold">21 Oct – 21 Nov 2026 &amp; counting</p>
             <h3 className="mt-2 font-display text-2xl font-bold">The comeback run</h3>
-            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, I bounced back in style: 2 school P.T. matches and 3 with friends (bigger than me btw).</p>
+            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, he bounced back in style: 2 school P.T matches and 3 with friends(bigger than him btw).</p>
             <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
               {[["5", "Matches"], ["16", "Goals"], ["8", "Assists"], ["24", "Goals + Assists"]].map(([v, l]) => (
                 <div key={l} className="rounded-lg bg-primary/40 p-4 text-center">
@@ -165,7 +165,7 @@ function Index() {
             </div>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {[["Solo training", "I train alone to sharpen my fitness, defending and ball control."], ["Football brain", "I have deep knowledge of tactics, players, history and the game."], ["Visca Barça", "I'm a huge Lionel Messi fan and a lifelong FC Barcelona supporter."]].map(([t, d]) => (
+            {[["Solo training", "Trains alone to sharpen fitness, defending and ball control."], ["Football brain", "Deep knowledge of tactics, players, history and the game."], ["Visca Barça", "Huge Lionel Messi fan and a lifelong FC Barcelona supporter."]].map(([t, d]) => (
               <div key={t} className="border-l-4 border-gold pl-5">
                 <h4 className="font-display text-xl font-bold">{t}</h4>
                 <p className="mt-1 text-primary-foreground/80">{d}</p>
