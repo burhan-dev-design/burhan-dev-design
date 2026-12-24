@@ -3,7 +3,7 @@
 I'm a 9th-grade student, developer, and football player building real-world web apps and working toward my first B2B SaaS product.
 
 ### What I'm Building
-- **AGHR & Co.** — Client website designed and built for a Chartered Accountancy firm in Surat.
+- **AGHR & Co.** — Client website designed and built for a Chartered Accountancy firm in Surat and made a website for the firm [aghr.lovable.app](https://aghr.lovable.app).
 - **Pending Document Tracker** *(in progress)* — A B2B SaaS tool to streamline document tracking and follow-ups.
 - **Personal Portfolio** — Live at [burhan-dev-design.lovable.app](https://burhan-dev-design.lovable.app)
 
