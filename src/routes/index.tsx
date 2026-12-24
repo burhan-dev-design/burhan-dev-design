@@ -24,7 +24,7 @@ const stats = [
 
 const journey = [
   { tag: "PT-1", title: "Scored 80%", text: "A strong start to 9th grade in the first Periodic Test." },
-  { tag: "2–3 months", title: "Self-study", text: "I studied on my own with discipline and focus — no shortcuts." },
+  { tag: "2–3 months", title: "Self-study", text: "Studied on my own with discipline and focus — no shortcuts." },
   { tag: "Term-1", title: "88% & Class Topper", text: "An 8-point jump that put me at the top of the class." },
 ];
 
@@ -84,11 +84,10 @@ function Index() {
         <SectionTitle kicker="About" title="Who I am" />
         <div className="grid gap-8 md:grid-cols-2">
           <p className="text-lg leading-relaxed text-muted-foreground">
-            I'm Burhanuddin, born on <strong className="text-foreground">4 June 2012</strong>. I'm a 9th grade student who loves learning,
-            coding and football. I've never scored below 75% in any exam, and I believe hard work and self-study can take you anywhere.
+            I'm Burhanuddin, a 9th grade student who loves learning, coding, and football. I've never scored below 75% in any exam, and I believe hard work and self-study can take you anywhere.
           </p>
           <ul className="space-y-3">
-            {[["Born", "4 June 2012"], ["Age", "14 years"], ["Grade", "9th"], ["Idol", "Lionel Messi"], ["Club", "FC Barcelona"]].map(([k, v]) => (
+            {[["Age", "14 years"], ["Grade", "9th"], ["Idol", "Lionel Messi"], ["Club", "FC Barcelona"]].map(([k, v]) => (
               <li key={k} className="flex justify-between border-b pb-3">
                 <span className="text-muted-foreground">{k}</span>
                 <span className="font-semibold">{v}</span>
@@ -126,6 +125,12 @@ function Index() {
               </div>
             </div>
           ))}
+          <div className="rounded-xl border bg-card p-7 shadow-card md:col-span-2">
+            <p className="text-xs font-semibold uppercase tracking-widest text-barca-red">BUILDING · B2B SaaS</p>
+            <h3 className="mt-2 font-display text-xl font-bold">Pending Document Tracker (v0.1)</h3>
+            <p className="mt-1 text-muted-foreground">A lightweight web tool for CA firms to replace messy WhatsApp follow-ups and spreadsheets when tracking missing client documents and deadlines. Stack: HTML, JavaScript &amp; Supabase (PostgreSQL).</p>
+            <p className="mt-4 text-sm text-muted-foreground">In development — private repo</p>
+          </div>
         </div>
       </section>
 
@@ -154,7 +159,7 @@ function Index() {
           <div className="mt-10 rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-7">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold">21 Oct – 21 Nov 2026 &amp; counting</p>
             <h3 className="mt-2 font-display text-2xl font-bold">The comeback run</h3>
-            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, I bounced back in style: 2 school P.T. matches and 3 with friends (bigger than him btw).</p>
+            <p className="mt-1 text-primary-foreground/80">After the 0–3 loss, I bounced back in style: 2 school P.T. matches and 3 against older friends.</p>
             <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
               {[["5", "Matches"], ["16", "Goals"], ["8", "Assists"], ["24", "Goals + Assists"]].map(([v, l]) => (
                 <div key={l} className="rounded-lg bg-primary/40 p-4 text-center">
