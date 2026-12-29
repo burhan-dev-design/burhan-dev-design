@@ -15,5 +15,5 @@ I'm a 9th-grade student, developer, and football player in Surat building real-w
 - **Tools & Stack:** React, Tailwind CSS, Vite, Supabase (PostgreSQL), GitHub
 
 ### Beyond Code
-- **Academics:** Term-1 topper (88%, up from 80% in PT-1), consistently maintaining 75%+.
+- **Academics:** Term-1 topper with 88%, up from 80% in PT-1.
 - **Football:** School team defender (1–0 win on debut), FC Barcelona & Messi supporter, actively training solo.
