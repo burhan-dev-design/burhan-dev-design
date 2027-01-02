@@ -5,6 +5,7 @@ I'm a 9th-grade student, developer, and football player in Surat building real-w
 ### What I'm Building
 - **AGHR & Co.** — Client website designed and built for a Chartered Accountancy firm in Surat: [aghr.lovable.app](https://aghr.lovable.app)
 - **PlyOps** *(prototype)* — B2B operations prototype for distribution and production workflows: [plyops.lovable.app](https://plyops.lovable.app)
+- **LOOMEGRID** *(prototype)* - prototype for textile workflows : [loomrid.cahatim52.workers.dev](https://loomgrid.cahatim52.workers.dev)
 - **Pending Document Tracker** *(in progress)* — A B2B SaaS tool to streamline document tracking and follow-ups.
 - **Personal Portfolio** — Live at [burhan-dev-design.lovable.app](https://burhan-dev-design.lovable.app)
 
